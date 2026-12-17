@@ -41,10 +41,16 @@ export interface OrchestratorRequest {
   session_id?: string | null;
 }
 
+const API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL ?? ""
+).replace(/\/+$/, "");
+
+const API_ENDPOINT = `${API_BASE_URL}/api/v1/orchestrator/process`;
+
 export async function processOrchestratorMessage(
   payload: OrchestratorRequest
 ): Promise<OrchestratorResponse> {
-  const response = await fetch("/api/v1/orchestrator/process", {
+  const response = await fetch(API_ENDPOINT, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
