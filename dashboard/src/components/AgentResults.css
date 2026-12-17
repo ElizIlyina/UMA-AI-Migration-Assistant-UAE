@@ -1,0 +1,160 @@
+
+.agent-results {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 14px 0;
+  min-width: 0;
+}
+
+.agent-results-header h3 {
+  margin: 0;
+  color: #102f60;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.agent-results-header p {
+  margin: 5px 0 0;
+  color: #788397;
+  font-size: 12px;
+}
+
+.agent-results-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agent-result-card {
+  padding: 14px;
+  border: 1px solid #e8eaf0;
+  border-radius: 13px;
+  background: #ffffff;
+  min-width: 0;
+}
+
+.agent-result-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-bottom: 12px;
+}
+
+.agent-result-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  color: #102f60;
+  background: #dce8f7;
+}
+
+.agent-result-title {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.agent-result-title strong {
+  color: #102f60;
+  font-size: 13px;
+}
+
+.agent-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: #788397;
+}
+
+.status-completed,
+.status-preliminary_guidance {
+  color: #00843d;
+}
+
+.status-failed {
+  color: #c8102e;
+}
+
+.status-requires_clarification,
+.status-needs_clarification,
+.status-undetermined {
+  color: #b68a35;
+}
+
+.agent-result-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.agent-result-field {
+  min-width: 0;
+}
+
+.agent-result-label {
+  margin-bottom: 4px;
+  color: #788397;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.agent-result-value {
+  color: #26364f;
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.agent-result-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.agent-result-list li {
+  margin: 4px 0;
+}
+
+.agent-result-empty {
+  margin: 0;
+  color: #788397;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.agent-summary,
+.agent-next-steps {
+  padding: 14px;
+  border-radius: 12px;
+  background: #dce8f7;
+  color: #102f60;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.agent-summary p {
+  margin: 6px 0 0;
+}
+
+.agent-human-approval {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 11px 12px;
+  border: 1px solid #eadfc8;
+  border-radius: 10px;
+  color: #87651f;
+  background: #fbf7ed;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.agent-human-approval svg {
+  flex-shrink: 0;
+}
